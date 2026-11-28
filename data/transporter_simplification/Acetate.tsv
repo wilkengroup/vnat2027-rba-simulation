@@ -1,0 +1,28 @@
+RID	Name
+PERM_16526	Permease CO2
+SYM_15378_16189	Symport H(+)::sulfate
+DF_17544	Diffusion hydrogencarbonate
+DF_28938	Diffusion NH4(+)
+EX_15377	Exchange H2O
+PERM_15377	Permease H2O
+DF_16526	Diffusion CO2
+EX_15379	Exchange O2
+DF_15378	Diffusion H(+)
+PERM_28938	Permease NH4(+)
+DF_43474	Diffusion phosphate
+DF_15377	Diffusion H2O
+DF_15379	Diffusion O2
+ABC_43474	Transport phosphate ABC
+PERM_17544	Permease hydrogencarbonate
+PERM_15379	Permease O2
+EX_17544	Exchange hydrogencarbonate
+EX_28938	Exchange NH4(+)
+SYM_15378_43474	Symport H(+)::phosphate
+EX_15378	Exchange H(+)
+EX_43474	Exchange phosphate
+DF_16189	Diffusion sulfate
+EX_16189	Exchange sulfate
+EX_16526	Exchange CO2
+SYM_15378_30089	Symport H(+)::acetate
+DF_30089	Diffusion acetate
+EX_30089	Exchange acetate

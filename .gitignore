@@ -1,0 +1,9 @@
+
+# ignore julia specific files
+Manifest.toml
+
+# ignore tmp dir (generated using prepare functions)
+tmp
+
+# ignore out dir (generated during simulations)
+out
